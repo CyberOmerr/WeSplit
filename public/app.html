@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My windows · WeSplit</title>
+  <script src="/assets/js/theme-init.js"></script>
+  <link rel="preload" href="/vendor/schibsted/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+  <script defer src="/vendor/chart/chart.umd.min.js"></script>
+</head>
+<body class="app-ui">
+  <div class="shell">
+    <aside class="side" id="side">
+      <a class="side-logo" href="#/dashboard"><svg class="mark" viewBox="0 0 64 80" width="24" height="30" aria-hidden="true"><path class="mk" d="M0 40.5V32A32 32 0 0 1 29 .14V40.5ZM0 46.5H29V80H0ZM35 46.5H64V80H35Z"/><path class="mk-lit" d="M35 .14A32 32 0 0 1 64 32V40.5H35Z"/></svg><span class="wordmark">wesplit</span></a>
+      <nav class="side-nav" id="side-nav"></nav>
+      <div class="side-foot">
+        <a class="me" href="#/profile"><div class="avatar" id="me-avatar"></div><div><div id="me-name" class="me-name"></div><div id="me-email" class="small muted"></div></div></a>
+        <button class="btn btn-ghost btn-sm btn-block" id="logout-btn" type="button">Sign out</button>
+        <div class="side-links"><a href="/terms">Terms</a><a href="/privacy">Privacy</a></div>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="top">
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu">
+          <svg class="ion" viewBox="0 0 512 512" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="32" d="M80 160h352M80 256h352M80 352h352"/></svg>
+        </button>
+        <h1 id="page-title" class="page-title">My windows</h1>
+        <div class="top-right"><a class="btn btn-accent btn-sm" href="#/marketplace">Invest</a></div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

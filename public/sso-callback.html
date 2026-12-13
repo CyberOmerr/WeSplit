@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Signing you in · WeSplit</title>
+  <script src="/assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+</head>
+<body class="sso">
+  <main class="sso-box" aria-live="polite">
+    <a class="logo" href="/home"><svg class="mark" viewBox="0 0 64 80" width="26" height="32" aria-hidden="true"><path class="mk" d="M0 40.5V32A32 32 0 0 1 29 .14V40.5ZM0 46.5H29V80H0ZM35 46.5H64V80H35Z"/><path class="mk-lit" d="M35 .14A32 32 0 0 1 64 32V40.5H35Z"/></svg><span class="wordmark">wesplit</span></a>
+    <p id="sso-msg">Signing you in…</p>
+    <a id="sso-back" class="btn btn-ghost hidden" href="/auth?mode=login">Back to sign in</a>
+  </main>
+  <script type="module" src="/assets/js/sso-callback.js"></script>
+</body>
+</html>

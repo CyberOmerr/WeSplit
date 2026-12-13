@@ -1,0 +1,10 @@
+node_modules/
+data/
+.env
+certs/
+dist/
+.runtime/
+
+# Starting passwords (only for local first start), local tool config
+LOGIN-DETAILS.txt
+.claude/

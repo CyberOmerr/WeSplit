@@ -1,0 +1,215 @@
+/* One typeface everywhere: Schibsted Grotesk (self-hosted, variable weight) */
+@font-face {
+  font-family: 'Schibsted Grotesk'; font-style: normal; font-display: swap; font-weight: 400 900;
+  src: url('/vendor/schibsted/schibsted-grotesk-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Schibsted Grotesk'; font-style: normal; font-display: swap; font-weight: 400 900;
+  src: url('/vendor/schibsted/schibsted-grotesk-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* ===== Themes =====
+   Estate (default): Navy #112250 · Sapphire #3B507D · Warm Taupe #BEB7A7 · Champagne #E7E2CE · Ivory #F5F4F0
+   Classic:          Ink #0B0F14 · Navy #0B1A5C · Royal #2F5BFF · Lime #D4F53C · White
+   Each has a light and a dark mode: <html data-theme="estate|classic" data-mode="light|dark">. */
+:root, [data-theme="estate"] {
+  --bg: #F5F4F0; --surface: #FFFFFF; --surface-2: #EFEDE6;
+  --ink: #112250; --ink-2: #3B4560; --muted: #636776; --faint: #6B685F;
+  --line: #E7E3D8; --line-2: #D8D2C3; --line-3: #BEB7A7;
+  --strong: #112250; --on-strong: #F5F4F0; --strong-hover: #1D3170;
+  --brand: #3B507D; --brand-2: #2E4068; --brand-ink: #FFFFFF; --brand-soft: #E9ECF3;
+  --accent: #E7E2CE; --accent-ink: #112250; --accent-hover: #DDD6BD; --accent-soft: #F3F0E5; --accent-line: #BEB7A7; --accent-mark: #BEB7A7;
+  --deep: #112250; --deep-2: #0C1838; --deep-ink: #F5F4F0; --deep-muted: #A7AEC4; --deep-line: rgba(245,244,240,.1); --deep-accent: #E7E2CE;
+  --glow: rgba(59,80,125,.6);
+  --chart-1: #3B507D; --chart-2: #A69C84; --chart-3: #112250; --chart-4: #BEB7A7; --chart-5: #7D8DB0; --chart-6: #D9D2BC;
+  --chart-soft-1: rgba(59,80,125,.12); --chart-soft-2: rgba(190,183,167,.32); --chart-grid: #ECE8DE; --tooltip: #112250;
+  --gradient: linear-gradient(100deg, #112250 0%, #3B507D 42%, #BEB7A7 74%, #E7E2CE 100%);
+  --fx-cable: #BEB7A7; --fx-pulse: #E7E2CE; --fx-tunnel: #3B507D; --fx-bg: #0C1838; --fx-slat: #3B507D; --fx-glint: #E7E2CE;
+  --glass: rgba(245,244,240,.82); --hover-row: rgba(17,34,80,.03); --overlay: rgba(12,24,56,.5); --tag-bg: rgba(255,255,255,.94);
+  --shadow: 0 1px 2px rgba(17,34,80,.04), 0 6px 24px -8px rgba(17,34,80,.1);
+  --shadow-lg: 0 24px 60px -20px rgba(17,34,80,.3);
+  --card-shadow: 0 1px 2px rgba(17,34,80,.18), 0 1px 3px 1px rgba(17,34,80,.09);
+  --card-shadow-hover: 0 1px 2px rgba(17,34,80,.2), 0 2px 6px 2px rgba(17,34,80,.12);
+  color-scheme: light;
+}
+[data-theme="estate"][data-mode="dark"] {
+  --bg: #0A1330; --surface: #0F1B3F; --surface-2: #16244D;
+  --ink: #F5F4F0; --ink-2: #D2CEC1; --muted: #8E95AD; --faint: #828EB9;
+  --line: #1C2A55; --line-2: #283868; --line-3: #3B507D;
+  --strong: #E7E2CE; --on-strong: #112250; --strong-hover: #F5F4F0;
+  --brand: #9DB0DB; --brand-2: #B6C5E6; --brand-ink: #0A1330; --brand-soft: #1A2A57;
+  --accent: #E7E2CE; --accent-ink: #112250; --accent-hover: #F5F4F0; --accent-soft: #232F55; --accent-line: #BEB7A7; --accent-mark: #E7E2CE;
+  --deep: #060D26; --deep-2: #040A1C; --deep-muted: #8E95AD; --deep-line: rgba(245,244,240,.08);
+  --glow: rgba(59,80,125,.75);
+  --chart-1: #9DB0DB; --chart-2: #E7E2CE; --chart-3: #BEB7A7; --chart-4: #3B507D; --chart-5: #6E81B3; --chart-6: #F5F4F0;
+  --chart-soft-1: rgba(157,176,219,.16); --chart-soft-2: rgba(231,226,206,.14); --chart-grid: #1C2A55; --tooltip: #040A1C;
+  --glass: rgba(10,19,48,.82); --hover-row: rgba(245,244,240,.03); --overlay: rgba(2,6,18,.65); --tag-bg: rgba(15,27,63,.9);
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 24px -8px rgba(0,0,0,.5);
+  --shadow-lg: 0 24px 60px -20px rgba(0,0,0,.7);
+  --card-shadow: 0 1px 2px rgba(0,0,0,.4), 0 1px 3px 1px rgba(0,0,0,.25);
+  --card-shadow-hover: 0 1px 2px rgba(0,0,0,.45), 0 2px 6px 2px rgba(0,0,0,.3);
+  color-scheme: dark;
+}
+[data-theme="classic"] {
+  --bg: #F7F8FA; --surface: #FFFFFF; --surface-2: #F3F4F7;
+  --ink: #0B0F14; --ink-2: #41464F; --muted: #696E78; --faint: #696C72;
+  --line: #ECEEF2; --line-2: #E2E5EB; --line-3: #CDD1D9;
+  --strong: #0B0F14; --on-strong: #FFFFFF; --strong-hover: #0B1A5C;
+  --brand: #2F5BFF; --brand-2: #2449E0; --brand-ink: #FFFFFF; --brand-soft: #EEF2FF;
+  --accent: #D4F53C; --accent-ink: #0B0F14; --accent-hover: #C9EC24; --accent-soft: #F5FBDC; --accent-line: #8FB300; --accent-mark: #D4F53C;
+  --deep: #0B0F14; --deep-2: #05070A; --deep-ink: #FFFFFF; --deep-muted: #9AA1B2; --deep-line: rgba(255,255,255,.08); --deep-accent: #D4F53C;
+  --glow: rgba(47,91,255,.55);
+  --chart-1: #2F5BFF; --chart-2: #8FB300; --chart-3: #0B1A5C; --chart-4: #D4F53C; --chart-5: #7C9BFF; --chart-6: #B8C7FF;
+  --chart-soft-1: rgba(47,91,255,.12); --chart-soft-2: rgba(212,245,60,.35); --chart-grid: #F0F1F4; --tooltip: #0B0F14;
+  --gradient: linear-gradient(100deg, #0B0F14 0%, #0B1A5C 38%, #2F5BFF 62%, #D4F53C 86%, #F7FDE6 100%);
+  --fx-cable: #2F5BFF; --fx-pulse: #D4F53C; --fx-tunnel: #0B1A5C; --fx-bg: #0B0F14; --fx-slat: #2F5BFF; --fx-glint: #D4F53C;
+  --glass: rgba(247,248,250,.82); --hover-row: #FAFBFC; --overlay: rgba(11,15,20,.45); --tag-bg: rgba(255,255,255,.94);
+  --shadow: 0 1px 2px rgba(11,15,20,.04), 0 6px 24px -8px rgba(11,15,20,.08);
+  --shadow-lg: 0 24px 60px -20px rgba(11,15,20,.25);
+  --card-shadow: 0 1px 2px rgba(11,15,20,.18), 0 1px 3px 1px rgba(11,15,20,.09);
+  --card-shadow-hover: 0 1px 2px rgba(11,15,20,.2), 0 2px 6px 2px rgba(11,15,20,.12);
+  color-scheme: light;
+}
+[data-theme="classic"][data-mode="dark"] {
+  --bg: #0B0F14; --surface: #12171F; --surface-2: #1A202A;
+  --ink: #F2F4F7; --ink-2: #C4C9D2; --muted: #8A91A0; --faint: #7F899E;
+  --line: #1F2631; --line-2: #2A3240; --line-3: #3A4352;
+  --strong: #F2F4F7; --on-strong: #0B0F14; --strong-hover: #D4F53C;
+  --brand: #7C9BFF; --brand-2: #9BB2FF; --brand-ink: #0B0F14; --brand-soft: #151E3A;
+  --accent-soft: #232A12; --accent-line: #D4F53C;
+  --deep: #05070A; --deep-2: #000000; --deep-muted: #8A91A0;
+  --chart-1: #7C9BFF; --chart-2: #D4F53C; --chart-3: #B8C7FF; --chart-4: #2F5BFF;
+  --chart-soft-1: rgba(124,155,255,.16); --chart-soft-2: rgba(212,245,60,.14); --chart-grid: #1F2631; --tooltip: #000000;
+  --glass: rgba(11,15,20,.82); --hover-row: rgba(255,255,255,.03); --overlay: rgba(0,0,0,.6); --tag-bg: rgba(18,23,31,.9);
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 24px -8px rgba(0,0,0,.5);
+  --shadow-lg: 0 24px 60px -20px rgba(0,0,0,.7);
+  --card-shadow: 0 1px 2px rgba(0,0,0,.4), 0 1px 3px 1px rgba(0,0,0,.25);
+  --card-shadow-hover: 0 1px 2px rgba(0,0,0,.45), 0 2px 6px 2px rgba(0,0,0,.3);
+  color-scheme: dark;
+}
+:root {
+  /* Legacy aliases used across the stylesheets */
+  --ink-base: var(--strong); --navy: var(--deep); --royal: var(--brand); --lime: var(--accent);
+  --danger: #C2362B; --danger-soft: #FCEEEC; --danger-line: #F2D3CF;
+  --ok: #0E8A4F; --ok-soft: #E8F6EE; --ok-line: #CFEBDA;
+  --warn: #8A5A00; --warn-soft: #FFF6E0;
+  --radius: 4px;
+  /* Brand corners are 4px; the only round shape is the arch */
+  --card-radius: 4px;
+  --radius-sm: 4px;
+  --font: 'Schibsted Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Type scale: every text size on every page comes from these ten steps */
+  /* Fluid: each step grows smoothly from a 375 px phone to a 1920 px monitor, then stops.
+     Phone → laptop (1280) → large monitor: body 16 → 17.8 → 19 px. Written in rem so browser text-size settings still apply. */
+  --fs-2xs: clamp(0.875rem, 0.8598rem + 0.0647vw, 0.9375rem);
+  --fs-xs: clamp(0.9375rem, 0.9223rem + 0.0647vw, 1rem);
+  --fs-sm: clamp(1rem, 0.9848rem + 0.0647vw, 1.0625rem);
+  --fs-base: clamp(1rem, 0.9545rem + 0.1942vw, 1.1875rem);
+  --fs-md: clamp(1.125rem, 1.0795rem + 0.1942vw, 1.3125rem);
+  --fs-lg: clamp(1.25rem, 1.1893rem + 0.2589vw, 1.5rem);
+  --fs-xl: clamp(1.375rem, 1.284rem + 0.3883vw, 1.75rem);
+  --fs-2xl: clamp(1.625rem, 1.5036rem + 0.5178vw, 2.125rem);
+  --fs-3xl: clamp(1.875rem, 1.6626rem + 0.9061vw, 2.75rem);
+  --fs-4xl: clamp(2.125rem, 1.8519rem + 1.1650vw, 3.25rem);
+  /* Text and hairlines on the always-dark navy surfaces (intro, sign-in side, photo overlays) */
+  --on-deep: var(--deep-ink); --on-deep-line: color-mix(in srgb, var(--deep-ink) 25%, transparent); --on-deep-veil: color-mix(in srgb, var(--deep-ink) 8%, transparent);
+  --display: var(--font);
+  /* Motion: strong ease-out for things entering, ease-in-out for things moving on screen */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+.display { font-family: var(--display); font-weight: 700; letter-spacing: -.04em; }
+[data-mode="dark"] {
+  --danger: #FF8A7E; --danger-soft: rgba(255,138,126,.1); --danger-line: rgba(255,138,126,.25);
+  --ok: #5FD49A; --ok-soft: rgba(95,212,154,.1); --ok-line: rgba(95,212,154,.25);
+  --warn: #F2C46B; --warn-soft: rgba(242,196,107,.1);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: var(--font); background: var(--bg); transition: background-color .2s; color: var(--ink); font-size: var(--fs-base); line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+button, input, select, textarea, optgroup { font-family: inherit; font-size: inherit; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+h1, h2, h3, h4 { margin: 0 0 .4em; line-height: 1.15; letter-spacing: -.025em; font-weight: 600; }
+p { margin: 0 0 1em; }
+img { max-width: 100%; display: block; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+.num { }
+.muted { color: var(--muted); }
+.small { font-size: var(--fs-xs); }
+.hidden { display: none !important; }
+.eyebrow-sm { font-size: var(--fs-2xs); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 4px;
+  border: 1px solid transparent; font: 500 var(--fs-sm)/1 var(--font); letter-spacing: -.005em; cursor: pointer; transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .16s var(--ease-out); text-decoration: none !important; white-space: nowrap; }
+.btn:active:not(:disabled) { transform: scale(.97); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-primary { background: var(--strong); color: var(--on-strong); }
+.btn-primary:hover:not(:disabled) { background: var(--strong-hover); }
+.btn-blue { background: var(--brand); color: var(--brand-ink); }
+.btn-blue:hover:not(:disabled) { background: var(--brand-2); }
+.btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line-2); }
+.btn-ghost:hover:not(:disabled) { border-color: var(--strong); }
+.btn-accent { background: var(--accent); color: var(--accent-ink); border-color: var(--accent-line); }
+.btn-accent:hover:not(:disabled) { background: var(--accent-hover); }
+.btn-danger { background: transparent; color: var(--danger); border-color: var(--danger-line); }
+.btn-danger:hover:not(:disabled) { background: var(--danger-soft); }
+.btn-sm { height: 36px; padding: 0 16px; font-size: var(--fs-xs); }
+.btn-lg { height: 52px; padding: 0 28px; font-size: var(--fs-base); }
+.btn-block { width: 100%; }
+
+/* Forms */
+label.field { display: flex; flex-direction: column; gap: 7px; font-size: var(--fs-xs); font-weight: 500; color: var(--ink-2); }
+.input, select.input, textarea.input { height: 48px; border: 1px solid var(--line-2); border-radius: var(--radius-sm); padding: 0 14px; font: 400 var(--fs-sm) var(--font);
+  color: var(--ink); background: var(--surface); width: 100%; transition: border-color .15s, box-shadow .15s; }
+textarea.input { height: auto; min-height: 120px; padding: 12px 14px; resize: vertical; line-height: 1.5; }
+.input::placeholder { color: var(--faint); }
+.input:hover { border-color: var(--line-3); }
+.input:focus { outline: none; border-color: var(--strong); box-shadow: 0 0 0 4px var(--chart-soft-1); }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.form-grid .full { grid-column: 1 / -1; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.alert { padding: 12px 14px; border-radius: var(--radius-sm); font-size: var(--fs-sm); margin: 0 0 12px; border: 1px solid transparent; }
+.alert-error { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-line); }
+.alert-ok { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-line); }
+.alert-info { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
+
+.badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 4px; font-size: var(--fs-2xs); font-weight: 500; background: var(--surface-2); color: var(--ink-2); text-transform: capitalize; }
+.badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .7; }
+.badge-ok { background: var(--ok-soft); color: var(--ok); }
+.badge-warn { background: var(--warn-soft); color: var(--warn); }
+.badge-danger { background: var(--danger-soft); color: var(--danger); }
+
+@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+
+/* Light/dark toggle (public pages) */
+.mode-toggle { width: 36px; height: 36px; border-radius: 4px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); display: inline-grid; place-items: center; cursor: pointer; flex: none; }
+.mode-toggle:hover { border-color: var(--strong); }
+.mode-toggle .sun { display: none; }
+[data-mode="dark"] .mode-toggle .sun { display: inline; }
+[data-mode="dark"] .mode-toggle .moon { display: none; }
+.fx-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+
+/* Avoid one-word last lines in running text and headings */
+p, li, dd { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
+
+
+/* Ionicons (React Native icon set): inherit the text colour like a font icon */
+.ion { fill: currentColor; stroke: currentColor; flex: none; vertical-align: -0.15em; }
+
+
+/* ===== Brand: the window mark =====
+   Four panes, one lit. --mark / --mark-lit on light surfaces; the -deep pair on navy. */
+:root, [data-theme="estate"] { --mark: #112250; --mark-lit: #BEB7A7; --mark-deep: #3B507D; --mark-deep-lit: #E7E2CE; --side-active: #3B507D; }
+[data-theme="estate"][data-mode="dark"] { --mark: #3B507D; --mark-lit: #E7E2CE; }
+[data-theme="classic"] { --mark: #0B0F14; --mark-lit: #2F5BFF; --mark-deep: #3A4352; --mark-deep-lit: #D4F53C; --side-active: #0B1A5C; }
+[data-theme="classic"][data-mode="dark"] { --mark: #3A4352; --mark-lit: #D4F53C; }
+.mark { flex: none; display: block; }
+.mark .mk { fill: var(--mark); }
+.mark .mk-lit { fill: var(--mark-lit); }
+.wordmark { font-weight: 700; letter-spacing: -.045em; line-height: 1; }

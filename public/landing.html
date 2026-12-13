@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WeSplit — Own your part of the city</title>
+  <meta name="description" content="Invest in fractional shares of rent-producing property across Pakistan from PKR 5,000 and earn monthly rental income.">
+  <script src="/assets/js/theme-init.js"></script>
+  <link rel="preload" href="/vendor/schibsted/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/vendor/motion/lenis.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+</head>
+<body class="home">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="/home"><svg class="mark" viewBox="0 0 64 80" width="21" height="26" aria-hidden="true"><path class="mk" d="M0 40.5V32A32 32 0 0 1 29 .14V40.5ZM0 46.5H29V80H0ZM35 46.5H64V80H35Z"/><path class="mk-lit" d="M35 .14A32 32 0 0 1 64 32V40.5H35Z"/></svg><span class="wordmark">wesplit</span></a>
+      <nav class="nav-links">
+        <a href="#film">Watch</a>
+        <a href="#split">How a share works</a>
+        <a href="#how">Getting started</a>
+        <a href="#platform">Platform</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta"><span id="mode-slot"></span><div class="nav-cta" id="nav-cta">
+        <a class="nav-signin" href="/auth?mode=login">Sign in</a>
+        <a class="btn btn-accent btn-sm" href="/auth?mode=register">Get started</a>
+      </div></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Desktop start-up intro: looping video background (enabled by landing.js on large screens only).
+         If the video file is missing or can't play, landing.js falls back to the Light Tunnel. -->
+    <section class="intro" id="intro" hidden>
+      <video class="intro-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      <div class="intro-in">
+        <h1 class="intro-title display">Own your part<br><span>of the city.</span></h1>
+        <div class="intro-cta" id="intro-cta">
+          <a class="btn btn-accent btn-lg" href="/auth?mode=register">Start investing</a>
+          <a class="btn btn-glass btn-lg" href="#split">See how a share works</a>
+        </div>
+      </div>
+      <a class="intro-scroll" href="#overview" aria-label="Scroll to overview"><span></span></a>
+    </section>
+
+    <section class="hero" id="overview">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title display">Own your part of the <span class="soft">city.</span></h1>
+            <p class="hero-alt display">Start with a single share.</p>
+            <p class="lead">Buy shares in rent-producing homes, apartments and shops in Karachi, Lahore, Islamabad and beyond. Your part of the rent arrives every month.</p>
+            <div class="hero-cta" id="hero-cta">
+              <a class="btn btn-accent btn-lg" href="/auth?mode=register">Start investing</a>
+              <a class="btn btn-ghost btn-lg" href="#split">See how a share works</a>
+            </div>
+          </div>
+
+          <form class="slip" id="calc" novalidate aria-labelledby="calc-title">
+            <p class="slip-title" id="calc-title">What could your money own?</p>
+            <label class="slip-amount">
+              <span>If I invest</span>
+              <span class="slip-input"><b>PKR</b><input id="calc-amount" inputmode="numeric" autocomplete="off" value="50,000" aria-describedby="calc-note"></span>
+            </label>
+            <div class="slip-presets" role="group" aria-label="Quick amounts">
+              <button type="button" data-v="5000">5,000</button>
+              <button type="button" data-v="50000">50,000</button>
+              <button type="button" data-v="250000">2,50,000</button>
+              <button type="button" data-v="1000000">10,00,000</button>
+            </div>
+            <dl class="slip-out" aria-live="polite">
+              <div><dt>Shares</dt><dd id="calc-shares">10</dd></div>
+              <div><dt>Rent to you, monthly</dt><dd><span id="calc-rent">PKR 292 – 458</span></dd></div>
+            </dl>
+            <p class="slip-note" id="calc-note">Estimate at PKR 5,000 a share (most listings) and the 7–11% target net yield. Targets, not guarantees; rent can go down as well as up.</p>
+            <a class="btn btn-primary btn-block" id="calc-cta" href="/auth?mode=register">Create your account</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- The WeSplit film (59 s, with voice-over). Nothing downloads until play is pressed. -->
+    <section class="section film" id="film" aria-labelledby="film-title">
+      <div class="wrap">
+        <div class="film-head">
+          <h2 class="sec-title display" id="film-title">WeSplit in a minute.</h2>
+          <p class="film-note">One building, divided into equal shares, and how your part of the rent reaches you. Turn the sound on.</p>
+        </div>
+        <figure class="film-frame">
+          <video id="film-video" controls playsinline preload="none" width="1920" height="1080"
+                 poster="/assets/video/wesplit-film-poster.jpg" aria-describedby="film-cap">
+            <source src="/assets/video/wesplit-film.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="/assets/video/wesplit-film.mp4">Download the film (MP4, 12 MB)</a>.
+          </video>
+          <figcaption id="film-cap">59 seconds · voice-over in English · figures are illustrations, not a listed property.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- The special moment: one building divides into shares, and one of them becomes yours -->
+    <section class="split" id="split" aria-labelledby="split-title">
+      <div class="split-pin">
+        <div class="wrap split-in">
+          <div class="split-copy">
+            <h2 class="display" id="split-title">How a share works</h2>
+            <ol class="split-steps">
+              <li class="is-on"><h3>One building.</h3><p>A rent-producing property, checked for title, tenancy and valuation before it is listed.</p></li>
+              <li><h3>Divided into equal shares.</h3><p>Most listings price a share at PKR 5,000, so you can start with one.</p></li>
+              <li><h3>Some of them are yours.</h3><p>Own 1% of the shares and you receive 1% of the net rent every month, and 1% of any gain when the property is sold.</p></li>
+            </ol>
+          </div>
+          <figure class="split-art">
+            <svg id="building" viewBox="-25 0 480 540" role="img" aria-label="Illustration: an apartment building divided into a grid of equal shares, with three of the shares highlighted as yours">
+              <g class="b-lines" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <!-- rooftop water tank and parapet -->
+                <path d="M262 62 h46 v-28 h-46 z M270 34 v-8 h30 v8 M266 62 v18 M304 62 v18"/>
+                <path d="M92 80 h40 v-18 h40 v18 M60 92 h280 M60 80 h280 v12"/>
+                <!-- facade -->
+                <path d="M60 92 v420 M340 92 v420 M40 512 h320"/>
+                <!-- floor lines -->
+                <path d="M60 162 h280 M60 232 h280 M60 302 h280 M60 372 h280 M60 442 h280"/>
+                <!-- windows: 5 floors x 4 -->
+                <path class="b-win" d="M82 112 h44 v34 h-44 z M148 112 h44 v34 h-44 z M208 112 h44 v34 h-44 z M274 112 h44 v34 h-44 z
+                  M82 182 h44 v34 h-44 z M148 182 h44 v34 h-44 z M208 182 h44 v34 h-44 z M274 182 h44 v34 h-44 z
+                  M82 252 h44 v34 h-44 z M148 252 h44 v34 h-44 z M208 252 h44 v34 h-44 z M274 252 h44 v34 h-44 z
+                  M82 322 h44 v34 h-44 z M148 322 h44 v34 h-44 z M208 322 h44 v34 h-44 z M274 322 h44 v34 h-44 z
+                  M82 392 h44 v34 h-44 z M148 392 h44 v34 h-44 z M208 392 h44 v34 h-44 z M274 392 h44 v34 h-44 z"/>
+                <!-- balcony rails -->
+                <path d="M76 160 h56 M142 160 h56 M202 160 h56 M268 160 h56 M76 230 h56 M268 230 h56 M142 300 h56 M202 300 h56 M76 370 h56 M268 370 h56 M142 440 h56 M202 440 h56"/>
+                <!-- ground-floor shops: shutters and a door -->
+                <path d="M76 462 h70 v50 M76 462 v50 M254 462 h70 v50 M254 462 v50 M182 470 h36 v42 M182 470 v42"/>
+                <path class="b-shutter" d="M76 472 h70 M76 482 h70 M76 492 h70 M76 502 h70 M254 472 h70 M254 482 h70 M254 492 h70 M254 502 h70"/>
+              </g>
+              <g class="b-cells" id="cells"></g>
+              <g class="b-tag" id="tag" opacity="0">
+                <path class="b-tag-line" d="M0 0 L46 -34 h52"/>
+                <text class="b-tag-text" x="52" y="-42">Your shares</text>
+              </g>
+            </svg>
+            <figcaption>Illustration, not a listed property.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="wrap">
+        <h2 class="sec-title display">From sign-up to your first window.</h2>
+        <ol class="ledger">
+          <li><span class="ledger-n">01</span><h3 class="display">Pick a property</h3><p>Every listing is checked for title, tenancy and valuation before it goes live.</p></li>
+          <li><span class="ledger-n">02</span><h3 class="display">Buy your shares</h3><p>Choose how many shares you want and pay by card, JazzCash, Easypaisa or bank transfer.</p></li>
+          <li><span class="ledger-n">03</span><h3 class="display">Collect rent</h3><p>Your share of the net rent is paid out in proportion to what you own.</p></li>
+          <li><span class="ledger-n">04</span><h3 class="display">Watch it add up</h3><p>Follow each property's value, and see the age your rent and savings could let you retire.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="platform" class="section platform">
+      <div class="wrap">
+        <div class="plat-head">
+          <h2 class="sec-title display">One dashboard for what you own.</h2>
+          <p class="plat-note">This is the marketplace you see after signing up, shown with demo data.</p>
+        </div>
+        <figure class="shot shot-main">
+          <img src="/assets/img/screens/marketplace.jpg" alt="WeSplit marketplace: filters beside listed properties with share price, net yield, growth and funding (demo data)" width="1600" height="1000" loading="lazy" decoding="async">
+        </figure>
+        <div class="tools">
+          <div class="tools-col">
+            <h3>If you're investing</h3>
+            <dl>
+              <div><dt>Marketplace</dt><dd>Filter by city, type, price and yield, and see the projected rent before you buy.</dd></div>
+              <div><dt>Area prices</dt><dd>Plot, house, apartment and shop prices by neighbourhood, to compare before you commit.</dd></div>
+              <div><dt>PSX tracker</dt><dd>Blue-chip Pakistan Stock Exchange shares, next to your property.</dd></div>
+              <div><dt>Retirement planner</dt><dd>The age your savings and rent could cover your spending.</dd></div>
+            </dl>
+          </div>
+          <div class="tools-col">
+            <h3>If you own a building</h3>
+            <dl>
+              <div><dt>List your property</dt><dd>Sell shares in a building you own to raise money without selling all of it.</dd></div>
+              <div><dt>Rental manager</dt><dd>Tenants, lease dates and income for property you already rent out.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap band-in">
+        <div>
+          <h2 class="display">We will never ask for your OTP.</h2>
+          <p class="band-sub">Not by phone, not by WhatsApp, not by email. If someone does, it isn't us. Here's what else protects your account.</p>
+        </div>
+        <dl class="band-list">
+          <div><dt>Encrypted before it's saved</dt><dd>Your personal details and uploaded documents are encrypted on our server.</dd></div>
+          <div><dt>One charge per checkout</dt><dd>Each payment carries its own key, so a double click or a refresh can't charge you twice.</dd></div>
+          <div><dt>Locked after failed sign-ins</dt><dd>Repeated wrong passwords lock the account, and each network gets a limited number of tries.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap faq">
+        <div>
+          <h2 class="sec-title display">Common questions</h2>
+          <p class="faq-more">Something else? <a href="#contact">Send us a message</a>.</p>
+        </div>
+        <div>
+          <details><summary>What does owning a share mean?</summary><p>Each property is divided into equal shares. Own 1% of the shares and you receive 1% of the net monthly rent, and 1% of any gain when the property is sold.</p></details>
+          <details><summary>What is the minimum investment?</summary><p>One share. Most listings price shares at PKR 5,000.</p></details>
+          <details><summary>Can I be charged twice by mistake?</summary><p>No. Every checkout has a unique payment key, so repeated clicks or a page refresh can never create a second charge.</p></details>
+          <details><summary>Are the area prices exact?</summary><p>They are indicative estimates to help you compare areas. Always get a local valuation before buying.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-sec">
+      <div class="wrap contact">
+        <div>
+          <h2 class="sec-title display">Talk to our team.</h2>
+          <p class="muted">Questions about a listing, or want to put your building on WeSplit? Send a message. Investors can also book a meeting from the dashboard.</p>
+        </div>
+        <form id="contact-form" class="card-form" novalidate>
+          <div id="contact-alert" class="hidden"></div>
+          <div class="form-grid">
+            <label class="field">Name<input class="input" name="name" required maxlength="80" autocomplete="name"></label>
+            <label class="field">Email<input class="input" name="email" type="email" required maxlength="255" autocomplete="email"></label>
+            <label class="field full">Subject<input class="input" name="subject" required maxlength="120"></label>
+            <label class="field full">Message<textarea class="input" name="message" required maxlength="3000"></textarea></label>
+            <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="logo" href="/home"><svg class="mark" viewBox="0 0 64 80" width="18" height="22" aria-hidden="true"><path class="mk" d="M0 40.5V32A32 32 0 0 1 29 .14V40.5ZM0 46.5H29V80H0ZM35 46.5H64V80H35Z"/><path class="mk-lit" d="M35 .14A32 32 0 0 1 64 32V40.5H35Z"/></svg><span class="wordmark">wesplit</span></a>
+        <nav class="foot-links"><a href="/terms">Terms &amp; Conditions</a><a href="/privacy">Privacy Policy</a><a href="/brand">Brand</a><a href="/home#contact">Contact</a><a href="/auth?mode=login">Sign in</a></nav>
+      </div>
+      <p class="foot-note">© 2026 WeSplit. Investing in property involves risk. Values can go down as well as up, and past performance does not guarantee future returns.</p>
+      <p class="foot-credit">Type: Schibsted Grotesk (SIL Open Font License). Motion: GSAP and Lenis. Intro and sign-in backgrounds adapted from React Bits.</p>
+    </div>
+  </footer>
+  <script src="/vendor/motion/gsap.min.js" defer></script>
+  <script src="/vendor/motion/ScrollTrigger.min.js" defer></script>
+  <script src="/vendor/motion/lenis.min.js" defer></script>
+  <script type="module" src="/assets/js/landing.js"></script>
+</body>
+</html>
